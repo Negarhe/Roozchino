@@ -1,6 +1,117 @@
 @import "tailwindcss";
-@import "@fontsource-variable/vazirmatn";
+@import "@fontsource-variable/estedad";
+@import "./tokens.css";
 
 @theme {
-  --font-sans: "Vazirmatn Variable", sans-serif;
+  --font-sans: "Estedad Variable", sans-serif;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-surface: var(--surface);
+  --color-accent: var(--accent);
+  --color-foreground: var(--foreground);
+  --color-muted-foreground: var(--muted-foreground);
+
+  --color-primary: var(--primary);
+  --color-primary-soft: var(--primary-soft);
+  --color-primary-foreground: var(--primary-foreground);
+
+  --color-divider: var(--divider);
+  --color-border: var(--border);
+
+  --color-danger: var(--danger);
+  --color-danger-soft: var(--danger-soft);
+
+  --color-focus: var(--focus);
+
+    /* Typography */
+  --text-page-title: var(--page-title-size);
+  --text-page-title--font-weight: var(--page-title-weight);
+
+  --text-section-title: var(--section-title-size);
+  --text-section-title--font-weight: var(--section-title-weight);
+
+  --text-body: var(--body-size);
+  --text-body--font-weight: var(--body-weight);
+
+  --text-caption: var(--caption-size);
+  --text-caption--font-weight: var(--caption-weight);
+
+  --text-button-text: var(--button-text-size);
+  --text-button-text--font-weight: var(--button-text-weight);
+
+    /* Spacing */
+  --spacing-text: var(--text-gap);
+  --spacing-icon: var(--icon-gap);
+  --spacing-row: var(--row-padding-y);
+
+  --spacing-page-mobile: var(--page-padding-mobile);
+  --spacing-card: var(--card-padding);
+
+  --spacing-column-tablet: var(--column-gap-tablet);
+  --spacing-column-desktop: var(--column-gap-desktop);
+
+  --spacing-section: var(--section-gap);
+  --spacing-page-desktop: var(--page-padding-desktop);
+  --spacing-section-large: var(--section-gap-large);
+
+    /* Sizing */
+  --spacing-icon-sm: var(--icon-sm);
+  --spacing-icon-md: var(--icon-md);
+  --spacing-icon-lg: var(--icon-lg);
+
+  --spacing-checkbox: var(--checkbox-size);
+
+  --spacing-control-sm: var(--control-sm);
+  --spacing-control-md: var(--control-md);
+  --spacing-control-lg: var(--control-lg);
+
+  --spacing-touch-target: var(--touch-target);
+
+    /* Radius */
+  --radius-checkbox: var(--checkbox-radius);
+  --radius-progress: var(--progress-radius);
+
+  --radius-button: var(--button-radius);
+  --radius-input: var(--input-radius);
+
+  --radius-notice: var(--notice-radius);
+  --radius-stats: var(--stats-radius);
+
+  --radius-card: var(--card-radius);
+  --radius-panel: var(--panel-radius);
+
+  --radius-dialog: var(--dialog-radius);
+  --radius-logo: var(--logo-radius);
+
+  --radius-badge: var(--badge-radius);
+
+    /* Shadows */
+  --shadow-card: var(--card-shadow);
+  --shadow-panel: var(--panel-shadow);
+  --shadow-button: var(--button-shadow);
+
+  --shadow-tooltip: var(--tooltip-shadow);
+
+  --shadow-dropdown: var(--dropdown-shadow);
+  --shadow-toast: var(--toast-shadow);
+
+  --shadow-modal: var(--modal-shadow);
+  --shadow-bottom-sheet: var(--bottom-sheet-shadow);
+}
+
+@layer base {
+  body {
+    background-color: var(--background);
+    color: var(--foreground);
+  }
+
+  [lang]:lang(fa) {
+    line-height: var(--line-height-fa);
+  }
+
+  [lang]:lang(en) {
+    line-height: var(--line-height-en);
+  }
 }
