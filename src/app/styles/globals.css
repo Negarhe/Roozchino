@@ -4,6 +4,11 @@
 
 @theme {
   --font-sans: "Estedad Variable", sans-serif;
+
+  /* Container Breakpoints */
+  --container-mobile: 21.9375rem;
+  --container-tablet: 41.25rem;
+  --container-desktop: 60rem;
 }
 
 @theme inline {
@@ -25,7 +30,7 @@
 
   --color-focus: var(--focus);
 
-    /* Typography */
+  /* Typography */
   --text-page-title: var(--page-title-size);
   --text-page-title--font-weight: var(--page-title-weight);
 
@@ -41,7 +46,7 @@
   --text-button-text: var(--button-text-size);
   --text-button-text--font-weight: var(--button-text-weight);
 
-    /* Spacing */
+  /* Spacing */
   --spacing-text: var(--text-gap);
   --spacing-icon: var(--icon-gap);
   --spacing-row: var(--row-padding-y);
@@ -56,7 +61,7 @@
   --spacing-page-desktop: var(--page-padding-desktop);
   --spacing-section-large: var(--section-gap-large);
 
-    /* Sizing */
+  /* Sizing */
   --spacing-icon-sm: var(--icon-sm);
   --spacing-icon-md: var(--icon-md);
   --spacing-icon-lg: var(--icon-lg);
@@ -69,7 +74,7 @@
 
   --spacing-touch-target: var(--touch-target);
 
-    /* Radius */
+  /* Radius */
   --radius-checkbox: var(--checkbox-radius);
   --radius-progress: var(--progress-radius);
 
@@ -87,7 +92,7 @@
 
   --radius-badge: var(--badge-radius);
 
-    /* Shadows */
+  /* Shadows */
   --shadow-card: var(--card-shadow);
   --shadow-panel: var(--panel-shadow);
   --shadow-button: var(--button-shadow);
