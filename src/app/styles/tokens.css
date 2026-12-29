@@ -42,7 +42,7 @@
 }
 
 /* Semantic Colors — Dark Theme */
-[data-theme="dark"] {
+[data-theme='dark'] {
   --background: var(--espresso-850);
   --surface: var(--espresso-700);
   --foreground: var(--cream-100);
@@ -192,7 +192,7 @@
 }
 
 /* Primitive Shadows — Dark Theme */
-[data-theme="dark"] {
+[data-theme='dark'] {
   --shadow-sm: 0 2px 6px #00000033;
   --shadow-md: 0 4px 12px #0000004d;
   --shadow-lg: 0 12px 34px #00000066;
@@ -200,7 +200,7 @@
 
 /* Semantic Shadows */
 :root,
-[data-theme="dark"] {
+[data-theme='dark'] {
   --card-shadow: var(--shadow-none);
   --panel-shadow: var(--shadow-none);
   --button-shadow: var(--shadow-none);

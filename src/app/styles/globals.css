@@ -1,9 +1,9 @@
-@import "tailwindcss";
-@import "@fontsource-variable/estedad";
-@import "./tokens.css";
+@import 'tailwindcss';
+@import '@fontsource-variable/estedad';
+@import './tokens.css';
 
 @theme {
-  --font-sans: "Estedad Variable", sans-serif;
+  --font-sans: 'Estedad Variable', sans-serif;
 
   /* Container Breakpoints */
   --container-mobile: 21.9375rem;
